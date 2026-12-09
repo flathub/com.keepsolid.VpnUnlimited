@@ -32,6 +32,6 @@ modules:
 
     sources:
       - type: archive
-        url: https://flatpak-releases.vpnunlimited.com/vpn-unlimited-9.7.3/vpn-unlimited-9.7.3-x86_64-flathub.tar.gz
-        sha256: 5026f96b2355cb63aca698ef30c5120f70f1b6eeb25313ab5d982ca35779f3df
+        url: https://flatpak-releases.vpnunlimited.com/vpn-unlimited-9.7.4/vpn-unlimited-9.7.4-x86_64-flathub.tar.gz
+        sha256: 8bb64b8af8ff4b674d407d6a6b7a3f042e9aa809160b23b793ad0b930b50ce22
         strip-components: 0
